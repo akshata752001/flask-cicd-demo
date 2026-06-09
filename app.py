@@ -1,7 +1,10 @@
 from flask import Flask
+
 app = Flask(__name__)
-@app.route(&quot;/&quot;)
+
+@app.route("/")
 def home():
-return &quot;Hello from GitHub Actions CI/CD&quot;
-if __name__ == &quot;__main__&quot;:
-app.run(host=&quot;0.0.0.0&quot;, port=80)
+    return "Hello from GitHub Actions CI/CD"
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=80)
